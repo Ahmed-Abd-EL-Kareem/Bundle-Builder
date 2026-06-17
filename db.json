@@ -1,0 +1,151 @@
+{
+  "steps": [
+    {
+      "id": 1,
+      "title": "Choose your cameras",
+      "icon": "camera",
+      "category": "cameras"
+    },
+    {
+      "id": 2,
+      "title": "Choose your plan",
+      "icon": "plan",
+      "category": "plan"
+    },
+    {
+      "id": 3,
+      "title": "Choose your sensors",
+      "icon": "sensor",
+      "category": "sensors"
+    },
+    {
+      "id": 4,
+      "title": "Add extra protection",
+      "icon": "protection",
+      "category": "accessories"
+    }
+  ],
+  "products": [
+    {
+      "id": "wyze-cam-v4",
+      "name": "Wyze Cam v4",
+      "category": "cameras",
+      "image": "/images/5.png",
+      "description": "The clearest Wyze Cam ever made.",
+      "price": 27.98,
+      "compareAtPrice": 35.98,
+      "badge": "Save 22%",
+      "variants": [
+        { "name": "White", "image": "/images/image.png" },
+        { "name": "Grey", "image": "/images/image1.png" },
+        { "name": "Black", "image": "/images/image2.png" }
+      ],
+      "learnMore": "Learn More"
+    },
+    {
+      "id": "wyze-cam-pan-v3",
+      "name": "Wyze Cam Pan v3",
+      "category": "cameras",
+      "image": "/images/4.png",
+      "description": "360° pan and 180° tilt security camera.",
+      "price": 23.99,
+      "compareAtPrice": 28.99,
+      "badge": "Save 12%",
+      "variants": [
+        { "name": "White", "image": "/images/image3.png" },
+        { "name": "Black", "image": "/images/image4.png" }
+      ],
+      "learnMore": "Learn More"
+    },
+    {
+      "id": "wyze-cam-floodlight-v2",
+      "name": "Wyze Cam Floodlight v2",
+      "category": "cameras",
+      "image": "/images/3.png",
+      "description": "2K floodlight camera with a 160° wide-angle view for your garage.",
+      "price": 69.98,
+      "compareAtPrice": 89.98,
+      "badge": "Save 22%",
+      "variants": [
+        { "name": "White", "image": "/images/image5.png" },
+        { "name": "Black", "image": "/images/image6.png" }
+      ],
+      "learnMore": "Learn More"
+    },
+    {
+      "id": "wyze-duo-cam-doorbell",
+      "name": "Wyze Duo Cam Doorbell",
+      "category": "cameras",
+      "image": "/images/2.png",
+      "description": "Two cameras. Two views. Double protection.",
+      "price": 69.98,
+      "compareAtPrice": null,
+      "badge": null,
+      "variants": null,
+      "learnMore": "Learn More"
+    },
+    {
+      "id": "wyze-battery-cam-pro",
+      "name": "Wyze Battery Cam Pro",
+      "category": "cameras",
+      "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuAS5waPdrbacbIO1l5QnX7MSU_Y-1EJ68-zPjjf2hIHLYL6j9sj9QT2erlK7FcwRs9FOlrnKkeHHkq9pZN5gkTnq4aj4MUdJAzhA6EoC667M2LZwSfK-BHDNTOlIP_oSU0LfIN5C_T8a8VLVzuLJDF0xpc5WRir29YwZm1kWqK3kq36ctP96xD0euFFzO3FS2yniGpFJp9bBaGl7biyPvGOoG_Vb9NsxC2O8MQe4SrXPuh_z_I7cVDtUt_bI-hK-W6bRO0PXe_pfgwJ",
+      "description": "Protect anywhere. See everything in 2.5K HDR. No power outlet needed.",
+      "price": 89.98,
+      "compareAtPrice": null,
+      "badge": null,
+      "variants": [
+        { "name": "White", "image": "/images/image7.png" },
+        { "name": "Black", "image": "/images/image8.png" }
+      ],
+      "learnMore": "Learn More"
+    },
+    {
+      "id": "cam-unlimited",
+      "name": "Cam Unlimited",
+      "category": "plan",
+      "image": "/images/1.png",
+      "description": "Protect anywhere. See everything in 2.5K HDR.",
+      "price": 9.99,
+      "compareAtPrice": 12.99,
+      "badge": null,
+      "variants": null,
+      "learnMore": null
+    },
+    {
+      "id": "wyze-sense-motion-sensor",
+      "name": "Wyze Sense Motion Sensor",
+      "category": "sensors",
+      "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuC-GI5Xi5P8e0CyIcL0CUuhNIAc2Ldr8AgGt5lzFagaE5f3xTM3tIchxhOwodJONB5UwJmyRfsIg7W3pxN6ddNa6O8wGy8h_JTJOSdz9RGmmSyKnlrmnCfUIZPmR7AHO2Ok7Y9X2lp9-K0ST1YuR6QTM-CvXZtfphzfY2L6Oo3Msq8AjB-XNNrxdX3e3AjRiTHJKhLojf78ugbvklzajbg_SK0XKNitT7A1sbok08oDZ7axbg-MS6BwUOthJpPcQ59E8arkZegg4qjx",
+      "description": "Motion detection sensor",
+      "price": 29.99,
+      "compareAtPrice": null,
+      "badge": null,
+      "variants": null,
+      "learnMore": "Learn More"
+    },
+    {
+      "id": "wyze-sense-hub",
+      "name": "Wyze Sense Hub (Required)",
+      "category": "sensors",
+      "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDN-C5VAKVZlM5rlWT16bZjHuW-PL7fQtk0TCvtesA_qWh0VG_i7uPkmAEJMgAWZkkr805UwmnRr2GyV0UZ_C9M3qhsI9G5YC2wBODtMTffDghT9rceYmhDWtjEI2kN3pk3nOXkmW4Xe9wIkFP0JR8s2P4ynvu1gg9asbfXxgeFZUzb-14hMXzi2Rfb3xMcQRJRcdUHNeaK2skqynq5a9izFGdR6HV-3i90uP7v94zI5LjZuMPlxNN2iBNDU3Cl6imtlMZ-ZnWlFdPh",
+      "description": "Smart hub for sensors",
+      "price": 0.00,
+      "compareAtPrice": 29.92,
+      "badge": null,
+      "variants": null,
+      "learnMore": "Learn More"
+    },
+    {
+      "id": "wyze-microsd-card-256gb",
+      "name": "Wyze MicroSD Card (256GB)",
+      "category": "accessories",
+      "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCtSaGPBIea1E8gn7eoMUCQ2MVX0oh1hUnZse_Vhaw50iowt6a-lVRD7MrCif3hkkyUc5py35kNpU3EbzE166E_uZIUJ-lkEf5h39aXQYBGIJatgrqrftAxyVYptNNXAJyGgYRB5OFIydUskwk2hQoECiX8WIR50C2H8PUOrsyLtqIlEmpCpZiXf7lfciXtUAuIKm3lRJWxSq9d6QONJrQjpeJ7q_pauatli_ZmYPHkOk5ECk-HLw2gSmYT-KMw-03ijQ1grpJZ_Sfw",
+      "description": "256GB storage for cameras",
+      "price": 20.98,
+      "compareAtPrice": null,
+      "badge": null,
+      "variants": null,
+      "learnMore": "Learn More"
+    }
+  ]
+}

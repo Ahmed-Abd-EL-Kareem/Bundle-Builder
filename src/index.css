@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-wyzePurple: #4E2FD2;
+  --color-wyzeLightBlue: #EDF4FF;
+  --color-wyzeGray: #F7F8F9;
+  --font-sans: "Hanken Grotesk", sans-serif;
+  --radius-wyze: 10px;
+  --animate-spin-slow: spin 15s linear infinite;
+}
+
+body {
+  font-family: 'Hanken Grotesk', sans-serif;
+  background-color: #fcfcfc;
+}
+
+.text-xxs {
+  font-size: 0.65rem;
+}
